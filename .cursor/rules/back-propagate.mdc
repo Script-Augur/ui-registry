@@ -1,0 +1,12 @@
+---
+description: Back-propagate local UI changes to Script-Augur/ui-registry
+alwaysApply: false
+---
+
+# Back-propagate to ui-registry
+
+When instructed to back-propagate a change from consumer apps back to this registry:
+
+1. Identify the modified component file(s).
+2. Strip project-specific Tailwind tokens and business logic.
+3. Open a PR against this repo with the source app commit hash and rationale.

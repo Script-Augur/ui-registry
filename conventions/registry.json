@@ -1,0 +1,33 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "items": [
+    {
+      "name": "project-conventions",
+      "type": "registry:item",
+      "title": "Script-Augur project conventions",
+      "description": "Agent rules, packages vs registry boundary, back-propagate guidance, and VS Code excludes for @script-augur.",
+      "files": [
+        {
+          "path": "AGENTS.md",
+          "type": "registry:file",
+          "target": "~/docs/script-augur/AGENTS.md"
+        },
+        {
+          "path": ".cursor/rules/packages-vs-registry.mdc",
+          "type": "registry:file",
+          "target": "~/.cursor/rules/packages-vs-registry.mdc"
+        },
+        {
+          "path": ".cursor/rules/back-propagate.mdc",
+          "type": "registry:file",
+          "target": "~/.cursor/rules/back-propagate.mdc"
+        },
+        {
+          "path": ".vscode/settings.script-augur.json",
+          "type": "registry:file",
+          "target": "~/.vscode/settings.script-augur.json"
+        }
+      ]
+    }
+  ]
+}

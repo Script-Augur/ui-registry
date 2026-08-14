@@ -1,0 +1,9 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "name": "script-augur",
+  "homepage": "https://github.com/Script-Augur/ui-registry",
+  "include": [
+    "components/ui/registry.json",
+    "conventions/registry.json"
+  ]
+}
