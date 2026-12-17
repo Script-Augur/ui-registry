@@ -6,6 +6,7 @@ Public [shadcn GitHub registry](https://ui.shadcn.com/docs/registry/github) for 
 
 ```bash
 pnpm dlx shadcn@latest add Script-Augur/ui-registry/button
+pnpm dlx shadcn@latest add Script-Augur/ui-registry/switch-on
 pnpm dlx shadcn@latest add Script-Augur/ui-registry/project-conventions
 ```
 

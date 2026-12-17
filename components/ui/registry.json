@@ -19,6 +19,18 @@
           "type": "registry:ui"
         }
       ]
+    },
+    {
+      "name": "switch-on",
+      "type": "registry:ui",
+      "title": "SwitchOn",
+      "description": "Ordered, exclusive JSX branching with SwitchOn, Case and Default, used instead of ternaries and && (the prefer-switch-on lint rule points here).",
+      "files": [
+        {
+          "path": "switch-on.tsx",
+          "type": "registry:ui"
+        }
+      ]
     }
   ]
 }
